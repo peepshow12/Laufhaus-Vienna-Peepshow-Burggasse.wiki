@@ -1,5 +1,6 @@
 Welcome to the Laufhaus-Vienna-Peepshow-Burggasse 
- The [Laufhaus](https://www.peepshowwien.at/) Vienna Peepshow is considered to be one of, if not the most beautiful clubs on the entire planet. It was originally built in 1978 and remains a testament to the originality of the club culture that existed at the time. Built-in the style of a medieval castle, it is modeled after the same architectural styles of those found in castles throughout Europe. Due to its stunning architecture, the club has been featured on numerous television programs, including Comedy Centrals. These programs have given a vivid account of the spectacular dance floor and elaborate, colorful lighting that permeate its hallways.
+ 
+The [Laufhaus](https://www.peepshowwien.at/) Vienna Peepshow is considered to be one of, if not the most beautiful clubs on the entire planet. It was originally built in 1978 and remains a testament to the originality of the club culture that existed at the time. Built-in the style of a medieval castle, it is modeled after the same architectural styles of those found in castles throughout Europe. Due to its stunning architecture, the club has been featured on numerous television programs, including Comedy Centrals. These programs have given a vivid account of the spectacular dance floor and elaborate, colorful lighting that permeate its hallways.
  
 
 
